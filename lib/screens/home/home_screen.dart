@@ -41,6 +41,7 @@ class HomeScreen extends ConsumerWidget {
                   Text(allProducts[index].title),
                   Text('£${allProducts[index].price}'),
 
+
                   if (cartProducts.contains(allProducts[index]))
                     TextButton(
                       onPressed: () {
